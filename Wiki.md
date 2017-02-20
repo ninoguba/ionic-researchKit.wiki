@@ -46,16 +46,16 @@ Welcome to the ionic-researchKit wiki!
     - [x] Name Capture
     - [x] Signature Capture
   - [x] PDF Generation
-- [ ] Active Tasks directives
+- [x] Active Tasks directives
   - [x] Countdown Step
   - [x] Completion Step
   - [x] Tapping Speed Task
   - [x] Audio Task
-  - [ ] Image Capture Task
-  - [ ] Video Capture Task
-  - [ ] Fitness Task
-  - [ ] Gait and Balance Task
-  - [ ] Spacial Memory Task
+  - [x] Image Capture Task
+  - [x] Video Capture Task
+  - [x] Fitness Task
+  - [x] Gait and Balance Task
+  - [x] Spacial Memory Task
 - [ ] Charts
 - [ ] Accounts
   - [ ] Login Step
